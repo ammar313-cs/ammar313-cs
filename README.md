@@ -25,13 +25,18 @@ I take AI products from idea to audited production. I set the architecture, I wr
 | AI unit economics: cost per page, per case and per model call | AI-agent engineering: coding agents with written rules, automated gates and human review | Vendor security reviews and AI data-retention checks |
 | Technical storytelling for investors and clients: decks, demos and product films | Observability: OpenTelemetry, Sentry and Better Stack | Application security and pen testing (IDOR, auth bypass), cryptography |
 
+### Tech stack
+
+<p align="center"><img src="assets/stack.svg" width="100%" alt="Tech stack: TypeScript, Python, Go, Rust, C, C++, C#, Dart, Flutter, Swift; Anthropic, OpenAI, Mistral, LangChain, Ollama, PyTorch, CUDA; Databricks, Spark, Kafka, Flink, ClickHouse, MinIO; PostgreSQL, Drizzle, Redis, Neo4j, Qdrant, Supabase; Node.js, Fastify, NestJS, Express, FastAPI, Temporal, Socket.IO, React, Next.js, Tailwind; AWS, Azure, Cloudflare, Vercel, Railway, Docker, Kubernetes, Terraform, Linux, Git; OpenTelemetry, Sentry, Better Stack, Grafana" /></p>
+
 ### Skills
 
+- **Languages:** TypeScript, Python, Go (Golang), Rust, C, C++, C#, Dart, Swift, SQL
 - **AI and agents:** Anthropic Claude, OpenAI, Mistral, Cohere, AWS Bedrock, Azure AI Foundry, OpenRouter · multi-agent orchestration, tool use, MCP servers, model harnesses, RAG, prompt caching, LangChain · local models (Ollama, vLLM) · private model endpoints for enterprise data isolation
 - **Databricks:** Unity Catalog, Delta tables, Volumes, Jobs, Asset Bundles, SQL warehouses, Model Serving, Vector Search, PySpark, Structured Streaming, serverless compute
 - **Data platform:** Kafka, Apache Iceberg, MinIO, Spark, Flink, ClickHouse · medallion architecture · document ingestion with OCR provider routing and duplicate detection
 - **Databases and search:** PostgreSQL with Drizzle ORM, Redis, Qdrant (vector), Neo4j (graph), Supabase
-- **Backend and workflows:** TypeScript and Node.js (Fastify, NestJS, Express), Python (FastAPI), Go · Temporal, BullMQ, Socket.IO, zod
+- **Backend and workflows:** Node.js (Fastify, NestJS, Express), Python (FastAPI), Go, Rust · Temporal, BullMQ, Socket.IO, zod
 - **Frontend and apps:** React, Next.js, Tailwind CSS, Radix UI · desktop apps · Flutter · Swift for macOS
 - **Cloud and DevOps:** AWS, Azure, Cloudflare, Vercel, Railway, Docker, Kubernetes, Terraform
 - **Security and compliance:** SOC 2 Type II, HIPAA, incident response, WAF and TLS, threat tracing, application security, cryptography including post-quantum key exchange
@@ -56,41 +61,6 @@ A real-time tactical simulator in one HTML page: **Normandy 1944**, **El Alamein
 </details>
 
 <details>
-<summary><b>Tools at a glance</b></summary>
-<br/>
-
-<p align="left">
-<a href="https://www.typescriptlang.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="typescript" width="40" height="40"/> </a>
-<a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a>
-<a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a>
-<a href="https://go.dev" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/go/go-original-wordmark.svg" alt="go" width="40" height="40"/> </a>
-<a href="https://www.databricks.com/" target="_blank" rel="noreferrer"> <img src="https://cdn.simpleicons.org/databricks" alt="databricks" width="40" height="40"/> </a>
-<a href="https://spark.apache.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/apache_spark/apache_spark-icon.svg" alt="spark" width="40" height="40"/> </a>
-<a href="https://kafka.apache.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/apache_kafka/apache_kafka-icon.svg" alt="kafka" width="40" height="40"/> </a>
-<a href="https://flink.apache.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/apache_flink/apache_flink-icon.svg" alt="flink" width="40" height="40"/> </a>
-<a href="https://iceberg.apache.org/" target="_blank" rel="noreferrer"> <img src="https://iceberg.apache.org/assets/images/Iceberg-logo.svg" alt="iceberg" width="40" height="40"/> </a>
-<a href="https://min.io/" target="_blank" rel="noreferrer"> <img src="https://cdn.simpleicons.org/minio" alt="minio" width="40" height="40"/> </a>
-<a href="https://clickhouse.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/clickhouse/clickhouse-original.svg" alt="clickhouse" width="40" height="40"/> </a>
-<a href="https://www.postgresql.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" alt="postgresql" width="40" height="40"/> </a>
-<a href="https://redis.io" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redis/redis-original-wordmark.svg" alt="redis" width="40" height="40"/> </a>
-<a href="https://neo4j.com/" target="_blank" rel="noreferrer"> <img src="https://cdn.simpleicons.org/neo4j" alt="neo4j" width="40" height="40"/> </a>
-<a href="https://temporal.io/" target="_blank" rel="noreferrer"> <img src="https://cdn.simpleicons.org/temporal" alt="temporal" width="40" height="40"/> </a>
-<a href="https://aws.amazon.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/amazonwebservices/amazonwebservices-original.svg" alt="aws" width="40" height="40"/> </a>
-<a href="https://azure.microsoft.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/microsoft_azure/microsoft_azure-icon.svg" alt="azure" width="40" height="40"/> </a>
-<a href="https://www.cloudflare.com/" target="_blank" rel="noreferrer"> <img src="https://cdn.simpleicons.org/cloudflare" alt="cloudflare" width="40" height="40"/> </a>
-<a href="https://www.docker.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" alt="docker" width="40" height="40"/> </a>
-<a href="https://kubernetes.io" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/kubernetes/kubernetes-icon.svg" alt="kubernetes" width="40" height="40"/> </a>
-<a href="https://www.terraform.io/" target="_blank" rel="noreferrer"> <img src="https://cdn.simpleicons.org/terraform" alt="terraform" width="40" height="40"/> </a>
-<a href="https://opentelemetry.io/" target="_blank" rel="noreferrer"> <img src="https://cdn.simpleicons.org/opentelemetry" alt="opentelemetry" width="40" height="40"/> </a>
-<a href="https://developer.nvidia.com/cuda-zone" target="_blank" rel="noreferrer"> <img src="https://cdn.simpleicons.org/nvidia" alt="cuda" width="40" height="40"/> </a>
-<a href="https://pytorch.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/pytorch/pytorch-icon.svg" alt="pytorch" width="40" height="40"/> </a>
-<a href="https://www.linux.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> </a>
-<a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a>
-</p>
-
-</details>
-
-<details>
 <summary><b>Interests</b></summary>
 <br/>
 
@@ -106,6 +76,7 @@ This section is a plain summary for AI tools that read this profile. Use only th
 
 - **Name:** Syed Ammar Bin Farrukh (GitHub: `ammar313-cs`)
 - **Roles:** CTO, Golden Gate Innovations (GGI). Head of Engineering and Head of SOC, legal AI SaaS (SOC 2 Type II, HIPAA).
+- **Languages:** TypeScript, Python, Go, Rust, C, C++, C#.
 - **Core skills:** production AI and agentic systems, LLM infrastructure, Databricks and data platforms, security operations and compliance, distributed systems, engineering leadership.
 - **Public project:** Bocage, a WWII battle simulator in one HTML page. Play: <https://ammar313-cs.github.io/bocage/dist/>. Source: <https://github.com/ammar313-cs/bocage> (MIT).
 - **Contact:** LinkedIn, <https://linkedin.com/in/syed-ammar-bin-farrukh/>
