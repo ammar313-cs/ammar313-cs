@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="330" viewBox="0 0 920 330" role="img" aria-labelledby="title desc">
+  <title id="title">ammar, booting in a terminal</title>
+  <desc id="desc">A terminal boots ammar: loaded weekdays.conf, mounted ~/side-quests, warning: 3 agents waiting for review. Then whoami prints: class cto, head of engineering, head of soc. weekdays: day job, production ai and security. weekends: side quests, then games. squad: ai agents, and i'm the commander. status: mehhhh.</desc>
+  <!--
+    Hero card for the profile README.
+    Static on purpose: nothing starts hidden, so the card is complete even where the animation clock never runs.
+    The only motion is the blinking cursor, and its frame at time zero is the visible one.
+  -->
+  <style>
+    .mono{font:14px ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace;fill:#E6D5C3}
+    .dim{fill:#8C7B6B}
+    .prompt{fill:#DEA584;font-weight:700}
+    .ok{fill:#A3BE6C;font-weight:700}
+    .warn{fill:#E3A857;font-weight:700}
+    .key{fill:#E3A857}
+    .title{font:12px ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;fill:#8C7B6B}
+    .cursor{animation:blink 1.1s steps(1) infinite}
+    @keyframes blink{50%{opacity:0}}
+    @media (prefers-reduced-motion:reduce){.cursor{animation:none}}
+  </style>
+
+  <rect x="0.5" y="0.5" width="919" height="329" rx="14" fill="#15110D" stroke="#3A2E24"/>
+  <path d="M14.5 0.5h891a14 14 0 0 1 14 14v22h-919v-22a14 14 0 0 1 14-14z" fill="#1F1812"/>
+  <line x1="0.5" y1="36.5" x2="919.5" y2="36.5" stroke="#3A2E24"/>
+  <circle cx="24" cy="18.5" r="6" fill="#CE422B"/>
+  <circle cx="44" cy="18.5" r="6" fill="#E3A857"/>
+  <circle cx="64" cy="18.5" r="6" fill="#A3BE6C"/>
+  <text x="460" y="23" text-anchor="middle" class="title">ammar@weekend: ~</text>
+
+  <text x="28" y="70" class="mono prompt">$</text>
+  <text x="46" y="70" class="mono">./boot ammar</text>
+
+  <text x="28" y="94" class="mono dim">[</text>
+  <text x="70" y="94" text-anchor="middle" class="mono ok">ok</text>
+  <text x="96" y="94" class="mono dim">]</text>
+  <text x="114" y="94" class="mono">loaded weekdays.conf</text>
+
+  <text x="28" y="118" class="mono dim">[</text>
+  <text x="70" y="118" text-anchor="middle" class="mono ok">ok</text>
+  <text x="96" y="118" class="mono dim">]</text>
+  <text x="114" y="118" class="mono">mounted ~/side-quests</text>
+
+  <text x="28" y="142" class="mono dim">[</text>
+  <text x="70" y="142" text-anchor="middle" class="mono warn">warn</text>
+  <text x="96" y="142" class="mono dim">]</text>
+  <text x="114" y="142" class="mono">3 agents waiting for review</text>
+
+  <text x="28" y="176" class="mono prompt">$</text>
+  <text x="46" y="176" class="mono">whoami --verbose</text>
+
+  <text x="28" y="202" class="mono key">class</text>
+  <text x="140" y="202" class="mono">cto · head of engineering · head of soc</text>
+  <text x="28" y="226" class="mono key">weekdays</text>
+  <text x="140" y="226" class="mono">day job: production ai + security</text>
+  <text x="28" y="250" class="mono key">weekends</text>
+  <text x="140" y="250" class="mono">side quests, then games</text>
+  <text x="28" y="274" class="mono key">squad</text>
+  <text x="140" y="274" class="mono">ai agents. i'm the commander</text>
+  <text x="28" y="298" class="mono key">status</text>
+  <text x="140" y="298" class="mono">mehhhh</text>
+  <rect x="196" y="285" width="9" height="17" fill="#DEA584" class="cursor"/>
+</svg>
